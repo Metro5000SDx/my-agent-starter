@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-decorators": "^7.29.0",
-    "@cloudflare/vite-plugin": "1.30.3",
+    "@cloudflare/vite-plugin": "1.42.1",
     "@cloudflare/workers-types": "^4.20260401.1",
     "@rolldown/plugin-babel": "^0.2.2",
     "@tailwindcss/vite": "^4.2.2",
@@ -47,6 +47,6 @@
     "tailwindcss": "^4.2.2",
     "typescript": "^6.0.2",
     "vite": "^8.0.3",
-    "wrangler": "4.79.0"
+    "wrangler": "4.103.0"
   }
 }
